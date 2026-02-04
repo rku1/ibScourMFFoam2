@@ -1,0 +1,4 @@
+ibScourMFnewFoam2.C
+IBOutput.C
+
+EXE = $(FOAM_USER_APPBIN)/ibScourMFnewFoam2
